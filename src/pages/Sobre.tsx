@@ -124,7 +124,17 @@ export default function Sobre() {
             </div>
           </div>
 
-          <div className="mt-12 flex justify-center">
+          <div className="mt-10 flex justify-center">
+            <div className="flex flex-col sm:flex-row items-center gap-3 px-6 py-4 rounded-2xl bg-white/5 border border-white/10 text-center sm:text-left">
+              <Clock className="w-6 h-6 text-accent-400 shrink-0" />
+              <div className="text-sm text-gray-300">
+                <span className="font-bold text-white">Horário de Funcionamento:</span>{' '}
+                Segunda a Sexta, das 08h30 às 18h00 • Sábado, das 08h00 às 17h00
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-8 flex justify-center">
              <a href="https://wa.me/5579991991198?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20m%C3%B3veis%20e%20colch%C3%B5es." target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 bg-brand-600 hover:bg-brand-500 text-white px-8 py-4 rounded-full font-bold transition-transform hover:scale-105 shadow-lg">
                <MessageCircle className="w-6 h-6" />
                WhatsApp Vendas: (79) 9 9199-1198

@@ -1,4 +1,4 @@
-import { MapPin, Phone, MessageCircle, ShoppingBag, Tag, Globe, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, MessageCircle, ShoppingBag, Tag, Globe, ArrowRight, Clock } from 'lucide-react';
 import { SITE_CONFIG } from '../config';
 import { motion } from 'motion/react';
 import SEO from '../components/SEO';
@@ -126,6 +126,14 @@ export default function BioLinks() {
                 </a>
               </div>
             ))}
+          </div>
+          <div className="mt-4 bg-brand-50 border border-brand-100 rounded-xl p-4 flex items-start gap-3">
+            <Clock className="w-4 h-4 text-brand-700 mt-0.5 shrink-0" />
+            <div className="text-xs text-brand-900 leading-relaxed">
+              <p className="font-bold mb-1">Horário de Funcionamento</p>
+              <p>Segunda a Sexta: 08h30 às 18h00</p>
+              <p>Sábado: 08h00 às 17h00</p>
+            </div>
           </div>
         </motion.div>
 
